@@ -1,0 +1,8 @@
+execute_process(COMMAND "${MIYO}" "${TEST}" OUTPUT_VARIABLE out ERROR_VARIABLE err ENCODING UTF-8)
+string(REPLACE ".mi" ".expected" expected_file "${TEST}")
+file(READ "${expected_file}" expected)
+string(REPLACE "\r" "" actual "${out}${err}")
+string(REPLACE "\r" "" expected "${expected}")
+if (NOT actual STREQUAL expected)
+    message(FATAL_ERROR "expected:\n${expected}\nactual:\n${actual}")
+endif()

@@ -1,0 +1,8 @@
+error: `12ab` is not a valid number  [E0101]
+ --> error_number.mi:1:10
+  |
+1 | main() = 12ab
+  |          ^^^^
+  |
+
+1 error generated

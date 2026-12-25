@@ -1,0 +1,2 @@
+(fn f (x: i32) (+ (+ 1 (call g (+ x 2) (call h))) 3))
+(fn last () (call f 1))

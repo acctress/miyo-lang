@@ -1,0 +1,50 @@
+error: unexpected `=`  [E0200]
+ --> error_many.mi:2:6
+  |
+2 | one( = 1
+  |      ^ expected `)` or name
+  |
+
+error: `12ab` is not a valid number  [E0101]
+ --> error_many.mi:3:9
+  |
+3 | two() = 12ab + $
+  |         ^^^^
+  |
+
+error: unexpected character `$`  [E0100]
+ --> error_many.mi:3:16
+  |
+3 | two() = 12ab + $
+  |                ^
+  |
+
+error: unexpected end of line  [E0200]
+ --> error_many.mi:6:14
+  |
+6 | three() = 1 +
+  |              ^ expected name or integer
+  |
+
+error: unexpected integer  [E0200]
+ --> error_many.mi:7:8
+  |
+7 | four() 4
+  |        ^ expected `=`
+  |
+
+error: unexpected integer  [E0200]
+ --> error_many.mi:8:12
+  |
+8 | five() = 5 5 5
+  |            ^ expected end of file, end of line or `+`
+  |
+
+error: unexpected `(`  [E0200]
+ --> error_many.mi:9:10
+  |
+9 | last() = (
+  |          ^ expected name or integer
+  |
+
+7 errors generated

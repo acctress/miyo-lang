@@ -1,0 +1,9 @@
+error: `99999999999999999999` is too large for an integer  [E0102]
+ --> error_integer.mi:2:10
+  |
+2 | main() = 99999999999999999999
+  |          ^^^^^^^^^^^^^^^^^^^^
+  |
+  = help: the largest is 9223372036854775807
+
+1 error generated

@@ -1,0 +1,8 @@
+error: unexpected character `é`  [E0100]
+ --> error_character.mi:1:14
+  |
+1 | main() = 1 + é
+  |              ^
+  |
+
+1 error generated

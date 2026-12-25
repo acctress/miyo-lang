@@ -1,0 +1,9 @@
+add(a: i32, b: i32) = a + b
+one( = 1
+two() = 12ab + $
+good() = add(1, 2)
+
+three() = 1 +
+four() 4
+five() = 5 5 5
+last() = (

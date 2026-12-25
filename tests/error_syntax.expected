@@ -1,0 +1,8 @@
+error: unexpected end of line  [E0200]
+ --> error_syntax.mi:1:13
+  |
+1 | main() = 1 +
+  |             ^ expected name or integer
+  |
+
+1 error generated
