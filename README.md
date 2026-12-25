@@ -1,20 +1,6 @@
 # Miyo
 
-A programming language. So far it parses a file and prints its AST.
-
-## Layout
-
-| Path | What it holds |
-|---|---|
-| `grammar/miyo.y` | the syntax rules (Bison) |
-| `grammar/miyo.l` | the tokens (Flex) |
-| `source/ast/` | the AST and its printer |
-| `source/parser/` | the parser's interface, `parser::parse` |
-| `source/support/` | source files, errors and how they're printed, colours |
-| `source/main.cpp` | the command line, using [clapp](https://github.com/acctress/clapp) |
-| `tests/` | each `x.mi` must print exactly `x.expected` |
-
-The generated parser goes in `build/generated/`.
+A programming language.
 
 ## Requirements
 
